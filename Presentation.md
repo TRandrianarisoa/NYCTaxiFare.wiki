@@ -1,8 +1,3 @@
----
-title: Présentation du Projet
----
-
-
 # Contexte
 
 En 2016, Google a proposé via la plateforme Kaggle une défi: Prédire le prix d'une course de taxi 
